@@ -377,3 +377,19 @@
   .page-projects .filter-button.is-active { border-color:var(--ink); }
   .page-home .hero-buttons .text-link { min-height:44px; display:inline-flex; align-items:center; }
 }
+
+
+/* Maquette de fond Microsoft Teams : conférence « L'IA dans la vie des femmes ». */
+.cosmos-case{margin-top:clamp(38px,5vw,76px)}
+.cosmos-case .detail-section-heading>p:last-child{max-width:920px;line-height:1.7;color:var(--muted)}
+.cosmos-figure{margin:25px 0 0;padding:12px;background:#1b1229;border:1px solid #6b567e;border-radius:19px;box-shadow:0 22px 46px rgba(35,23,54,.13)}
+.cosmos-preview{display:block;overflow:hidden;border-radius:12px;aspect-ratio:16/9;background:linear-gradient(140deg,#1c1427,#423156)}
+.cosmos-preview img{display:block;width:100%;height:100%;object-fit:contain}
+.cosmos-figure figcaption{padding:15px 12px 8px;color:#e6dff0;font-size:13px;line-height:1.6}
+.cosmos-actions{display:flex;align-items:center;gap:11px;flex-wrap:wrap;margin-top:21px}
+.cosmos-actions a{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;text-decoration:none;font-size:13px;font-weight:700;line-height:1.3;padding:12px 18px;border:1px solid var(--line,#d5d5cf);border-radius:8px}
+.cosmos-actions a.button-primary{background:#d3ff51;color:#171d19;border-color:#171d19}
+.cosmos-actions a.button-secondary{background:var(--paper,#f5f4ee);color:var(--ink,#17221d)}
+.cosmos-actions a:hover{transform:translateY(-1px)}
+@media(max-width:580px){.cosmos-figure{padding:6px;border-radius:12px}.cosmos-preview{border-radius:8px}.cosmos-actions a{width:100%;justify-content:space-between}.cosmos-figure figcaption{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.cosmos-actions a:hover{transform:none}}
