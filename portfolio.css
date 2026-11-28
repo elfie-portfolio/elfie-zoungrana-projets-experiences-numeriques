@@ -393,3 +393,21 @@
 .cosmos-actions a:hover{transform:translateY(-1px)}
 @media(max-width:580px){.cosmos-figure{padding:6px;border-radius:12px}.cosmos-preview{border-radius:8px}.cosmos-actions a{width:100%;justify-content:space-between}.cosmos-figure figcaption{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.cosmos-actions a:hover{transform:none}}
+
+/* Étude de cas : conférence BECOMTECH « L'IA dans la vie des femmes ». */
+.conference-case{margin-top:clamp(40px,5vw,78px)}
+.conference-case .detail-section-heading>p:last-child,.conference-case>p{max-width:1050px;line-height:1.75;color:var(--muted)}
+.conference-case>h3{font-size:clamp(20px,2.1vw,28px);letter-spacing:-.02em;margin:30px 0 15px}
+.conference-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
+.conference-metrics>div{display:flex;flex-direction:column;gap:6px;padding:20px 22px;border:1px solid #d8d3e6;background:#f1eff9;border-radius:12px}
+.conference-metrics strong{font-size:clamp(30px,3vw,48px);line-height:1.1;letter-spacing:-.05em;color:#462967}
+.conference-metrics span{font-size:12px;color:#665c74}
+.conference-speakers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.conference-speakers article{border:1px solid var(--line,#d3d2c9);border-radius:13px;padding:20px 22px;background:var(--paper,#f7f6f0)}
+.conference-speakers h4{font-size:18px;margin:0 0 9px}
+.conference-speakers p{font-size:13px;line-height:1.6;margin:0;color:var(--muted)}
+.conference-case .conference-note{border-left:3px solid #7155a8;padding-left:15px;font-size:12px;max-width:1000px}
+.conference-links{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 7px}
+.conference-links a{display:inline-flex;align-items:center;gap:12px;padding:12px 16px;border:1px solid var(--line,#d3d2c9);border-radius:8px;color:var(--ink,#17221d);font-weight:750;text-decoration:none;font-size:13px}
+.conference-links a:hover{background:#ece7f5}
+@media(max-width:640px){.conference-speakers{grid-template-columns:1fr}.conference-metrics{gap:7px}.conference-metrics>div{padding:11px}.conference-metrics strong{font-size:29px}.conference-metrics span{font-size:10px}.conference-links a{width:100%;justify-content:space-between}}
