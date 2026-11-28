@@ -539,9 +539,9 @@ export const projects = [
     ],
     takeaway: 'Cet engagement m’a appris à organiser le travail d’une équipe et à prendre la parole avec plus d’assurance. Il m’a aussi donné envie de rendre les sujets tech plus faciles à comprendre et de montrer que les filles y ont toute leur place.',
     skills: ['Coordination de projet', 'Animation de réunions', 'Prise de parole', 'Communication', 'Organisation événementielle', 'Travail en équipe'],
-    tools: ['Google Workspace', 'Microsoft Teams'],
+    tools: ['Google Workspace', 'Microsoft Teams', 'Figma'],
     facts: [{label:'Découverte',value:'JUMP IN TECH · Poissy · Été 2022'},{label:'Suite du parcours',value:'TOGETHER IN TECH, puis communauté des Ambassadrices'},{label:'Engagement étudiant',value:'Engagement étudiant à Paris 8'}],
-    deliverables: 'Des interventions et des présentations, un calendrier et des outils de suivi, les listes et les badges de l’événement, ainsi que la préparation et l’animation d’une conférence en ligne.',
+    deliverables: 'Des interventions et des présentations, des outils de suivi, des supports de communication, la préparation et l’animation d’une conférence en ligne, ainsi qu’une maquette de fond Teams retravaillée dans Figma.',
     highlights: {
       eyebrow:'DES RESPONSABILITÉS CONCRÈTES',title:'De l’idée à la rencontre.',
       items:[
@@ -550,7 +550,7 @@ export const projects = [
         {title:'Actions de sensibilisation & forums',text:'Échanges avec des élèves et des étudiantes, présentation de JUMP IN TECH et TOGETHER IN TECH, réponses aux questions et rencontres avec des professionnelles de la tech.'}
       ]
     },
-    resources: [{label:'Découvrir les programmes BECOMTECH',info:'Site de l’association',url:'https://becomtech.fr/nos-programmes/',kind:'web'}]
+    resources: [{label:'Découvrir les programmes BECOMTECH',info:'Site de l’association',url:'https://becomtech.fr/nos-programmes/',kind:'web'},{label:'Ouvrir la maquette Figma',info:'Fond de visioconférence en quatre panneaux',url:'https://www.figma.com/design/zT7orZvvtVy9uThDTv3FFX?node-id=1-684',kind:'web'},{label:'Voir le fond Teams',info:'Maquette illustrée · 1920 × 1080',url:'/elfie-zoungrana-projets-experiences-numeriques/assets/becomtech/fond-visio-teams-ia-femmes.svg',kind:'web'},{label:'Revoir la conférence sur l’IA',info:'Replay de la rencontre du 11 mars 2026',url:'https://youtu.be/_m1Cfkk4ecA',kind:'web'}]
   },
   {
     id: 'wonderball', title: 'Wonderball', category: 'design', year: '',
