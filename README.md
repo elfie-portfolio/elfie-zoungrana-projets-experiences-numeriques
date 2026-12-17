@@ -1,4 +1,4 @@
-# Elfie Zoungrana — Projets & expériences numériques
+# Elfie Zoungrana · Projets & expériences numériques
 
 Portfolio d’Elfie Zoungrana : communication numérique, UX/UI design, projets web, datavisualisation et engagements associatifs.
 
