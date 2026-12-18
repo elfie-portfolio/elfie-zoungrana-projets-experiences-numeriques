@@ -24,13 +24,13 @@ export const projects = [
     short: 'Explorer 443 stations Trilib’ dans les vingt arrondissements de Paris, avec une carte et des filtres interactifs.',
     lead: 'Localiser et comparer les stations Trilib’ recensées à Paris.',
     tags: ['Datavisualisation', 'Cartographie', 'Open data'],
-    context: 'Mini-projet personnel réalisé à partir des données ouvertes de la Ville de Paris. Le jeu de données préparé dans Google Sheets contient 443 stations signalées en service ; les 6e et 19e arrondissements font l’objet d’un focus.',
-    contribution: 'Préparation des données publiques, contrôle des identifiants, traitement des coordonnées, création des graphiques et filtres interactifs, analyse et documentation des limites.',
-    approach: ['Vérifier les données et ne conserver que les stations signalées en service', 'Mettre en forme les coordonnées et comparer la répartition par arrondissement', 'Rendre la cartographie interactive et expliquer les limites de l’analyse'],
-    takeaway: 'Les écarts de nombre de stations ne prouvent pas à eux seuls une différence d’accès au tri : superficie, population et autres équipements doivent aussi être étudiés.',
-    skills: ['Cartographie de données', 'Datavisualisation', 'Préparation de données', 'Développement web', 'Analyse critique'],
+    context: 'Un mini-projet personnel construit à partir des données ouvertes de la Ville de Paris. Après une préparation dans Google Sheets, le jeu de données réunit 443 stations Trilib’ en service, avec un zoom sur les 6e et 19e arrondissements.',
+    contribution: 'Préparation des données publiques, contrôle des identifiants et traitement des coordonnées, puis création de la carte, des graphiques et des filtres interactifs.',
+    approach: ['Vérifier les données et ne conserver que les stations signalées en service', 'Mettre en forme les coordonnées et comparer la répartition par arrondissement', 'Rendre la carte interactive et présenter les résultats en quelques phrases'],
+    takeaway: 'Ce projet m’a appris à passer d’un tableau brut à une carte lisible : nettoyer les données, choisir ce que l’on montre et guider la lecture avec des filtres simples.',
+    skills: ['Cartographie de données', 'Datavisualisation', 'Préparation de données', 'Développement web', 'Analyse de données'],
     tools: ['Google Sheets', 'HTML', 'CSS', 'JavaScript', 'SVG'],
-    facts: [{label:'Source',value:'Ville de Paris · Paris Data'},{label:'Stations',value:'443 dans l’extraction publique'},{label:'Focus',value:'6e et 19e arrondissements'}],
+    facts: [{label:'Source',value:'Ville de Paris · Paris Data'},{label:'Stations',value:'443 stations en service'},{label:'Focus',value:'6e et 19e arrondissements'}],
     resources: [
       {label:'Explorer le tableau de bord',info:'Carte, filtres et classement',url:'/elfie-zoungrana-projets-experiences-numeriques/data/trilib.html',kind:'web'},
       {label:'Consulter les données sources',info:'Paris Data · Open data',url:'https://opendata.paris.fr/explore/dataset/dechets-menagers-points-dapport-volontaire-stations-trilib/',kind:'web'}
@@ -43,13 +43,13 @@ export const projects = [
     short: 'Explorer la place des femmes dans les professions du numérique en France et parmi les spécialistes TIC en Europe.',
     lead: 'Des données publiques pour mieux comprendre la place des femmes dans la tech.',
     tags: ['Datavisualisation', 'Données ouvertes', 'HTML · CSS · JavaScript'],
-    context: 'Création autonome d’une page interactive à partir de statistiques publiques de l’Insee et d’Eurostat sur l’emploi numérique en 2025.',
-    contribution: 'Sélection et vérification des sources, préparation des données, création des graphiques et filtres interactifs, rédaction des résultats et des limites méthodologiques.',
-    approach: ['Étudier les périmètres statistiques des sources', 'Organiser les indicateurs et construire des graphiques interactifs', 'Vérifier les chiffres, citer les sources et expliciter les limites'],
-    takeaway: 'Comparer deux sources demande de vérifier que leurs définitions couvrent bien les mêmes populations : les professions numériques de l’Insee et les spécialistes TIC d’Eurostat ne sont pas directement comparables.',
-    skills: ['Analyse de données', 'Données publiques', 'Datavisualisation', 'Développement web', 'Esprit critique'],
+    context: 'Une page interactive créée à partir des statistiques publiques de l’Insee et d’Eurostat sur la place des femmes dans les métiers du numérique.',
+    contribution: 'Sélection et vérification des sources, préparation des données, création des graphiques et des filtres interactifs, puis rédaction des résultats.',
+    approach: ['Choisir les sources et comprendre ce que mesure chaque indicateur', 'Organiser les indicateurs et construire des graphiques interactifs', 'Vérifier les chiffres et citer les sources'],
+    takeaway: 'Ce projet m’a appris à lire de près les définitions : les professions numériques de l’Insee et les spécialistes TIC d’Eurostat ne recouvrent pas les mêmes métiers, c’est pourquoi les chiffres français et européens sont présentés séparément.',
+    skills: ['Analyse de données', 'Données publiques', 'Datavisualisation', 'Développement web', 'Recherche documentaire'],
     tools: ['HTML', 'CSS', 'JavaScript'],
-    facts: [{label:'Sources',value:'Insee · Eurostat'},{label:'Données',value:'Emploi numérique, 2025'}],
+    facts: [{label:'Sources',value:'Insee · Eurostat'},{label:'Données',value:'Emploi dans le numérique · 2025'}],
     resources: [
       {label:'Explorer le tableau de bord',info:'Visualisations et filtres interactifs',url:'/elfie-zoungrana-projets-experiences-numeriques/data/femmes-tech.html',kind:'web'},
       {label:'Consulter les données de l’Insee',info:'Source publique',url:'https://www.insee.fr/fr/statistiques/6797392',kind:'web'},
@@ -62,11 +62,11 @@ export const projects = [
     short: 'Imaginer une application pour trouver un mentor dans le numérique et réfléchir à la façon de la faire connaître.',
     lead: 'Un mentor, un réseau, un nouveau cap dans le numérique.',
     tags: ['UX/UI', 'Stratégie de promotion', 'Mentorat'],
-    status: 'Projet fictif · Étude & maquette',
+    status: 'Étude & maquette mobile',
     context: 'Nous avons créé NextStep en licence 3, dans le cours « Méthodes de promotion d’un site web ». Avec Diandra Agnassia, nous avons imaginé une application pour les personnes qui débutent ou se reconvertissent dans le numérique. L’idée vient d’un constat simple : après une formation, on peut encore avoir besoin de conseils, de contacts et d’une personne avec qui échanger.',
-    contribution: 'Travail en binôme avec Diandra Agnassia : définition de l’idée, création de profils types, comparaison de services existants et organisation des étapes dans l’application. Le projet comprend aussi un plan pour faire connaître le service et une maquette mobile sur Figma.',
+    contribution: 'En binôme avec Diandra Agnassia, j’ai participé à la définition de l’idée, à la création des personas, à la comparaison des services existants et à l’organisation du parcours dans l’application. Nous avons aussi construit un plan de promotion et une maquette mobile sur Figma.',
     approach: [
-      'Créer trois personas, c’est-à-dire des profils fictifs, pour mieux comprendre les besoins des personnes en reconversion, des jeunes diplômés et des mentors.',
+      'Créer trois personas pour mieux cerner les besoins des personnes en reconversion, des jeunes diplômés et des mentors.',
       'Comparer LinkedIn, OpenClassrooms et Malt, puis faire une analyse SWOT : les points forts, les limites, les possibilités et les risques du projet.',
       'Prévoir les étapes dans l’application : choisir son rôle et son objectif, trouver un mentor, échanger et consulter des ressources.',
       'Choisir les couleurs et le style de l’application, et imaginer une version gratuite avec une offre payante pour aller plus loin.',
@@ -96,7 +96,7 @@ export const projects = [
     },
     personas: {
       title: 'Trois profils, des besoins précis.',
-      intro: 'Ces trois profils fictifs nous ont aidées à choisir les fonctions de l’application en partant des besoins de chaque personne.',
+      intro: 'Ces trois personas nous ont aidées à choisir les fonctions de l’application à partir des besoins de chacun.',
       items: [
         {name: 'Kaneza', role: 'En reconversion', need: 'Préciser son projet en communication numérique, trouver des conseils et se sentir moins seule.', response: 'Des étapes à suivre, des ressources utiles et des échanges avec une personne expérimentée.'},
         {name: 'Richard', role: 'Mentor expérimenté', need: 'Partager son expérience de développeur en gardant du temps pour ses autres activités.', response: 'Un espace mentor pour fixer les objectifs et indiquer ses disponibilités.'},
@@ -110,7 +110,7 @@ export const projects = [
       {name: 'Blanc', color: '#FFFFFF'}
     ],
     galleryHeading: 'Trouver de l’aide pour la suite.',
-    galleryIntro: 'Voici quatre des douze écrans : suivre ses objectifs, trouver un mentor, échanger et consulter des ressources. Les profils et les conversations sont inventés pour la maquette.',
+    galleryIntro: 'Quatre des douze écrans de l’application : suivre ses objectifs, trouver un mentor, échanger avec la communauté et consulter des ressources.',
     gallery: [
       {title: 'Mon tableau de bord', image: '/elfie-zoungrana-projets-experiences-numeriques/assets/nextstep/dashboard.webp', alt: 'Tableau de bord NextStep personnalisé avec le prénom Elfie et un objectif de reconversion en communication digitale.'},
       {title: 'Trouver un mentor', image: '/elfie-zoungrana-projets-experiences-numeriques/assets/nextstep/mentors.webp', alt: 'Liste de mentors NextStep avec recherche par métier, compétence ou accompagnement.'},
@@ -119,7 +119,7 @@ export const projects = [
     ],
     promotion: {
       title: 'Faire connaître l’application et donner envie de revenir.',
-      intro: 'Dans le cadre du cours, nous avons proposé plusieurs façons de faire connaître NextStep selon les personnes à toucher. Ce sont des idées de lancement pour un projet fictif.',
+      intro: 'Pour faire connaître NextStep, nous avons choisi des canaux adaptés à chaque public : les mentors, les jeunes diplômés et les personnes en formation.',
       channels: [
         {title: 'LinkedIn', audience: 'Mentors & partenaires', text: 'Présenter le concept, partager des retours d’expérience et proposer des conseils sur les parcours dans le numérique.'},
         {title: 'Instagram, TikTok & Snapchat', audience: 'Jeunes diplômées et diplômés', text: 'Imaginer des formats courts : conseils sur les métiers, parcours inspirants et présentation des fonctionnalités.'},
@@ -128,10 +128,9 @@ export const projects = [
       phases: [
         {title: 'Un lancement progressif', text: 'Commencer avec un groupe limité, recueillir des retours, puis élargir la communication et encourager le bouche-à-oreille.'},
         {title: 'Une communauté à animer', text: 'Proposer des discussions, des événements en ligne et des témoignages des membres.'}
-      ],
-      limit: 'Deux points seraient à vérifier avant un lancement : trouver des mentors disponibles et garder une communauté active. Il resterait à tester l’offre gratuite, l’offre payante et l’accompagnement proposé.'
+      ]
     },
-    mediaNote: 'Les personas, profils et échanges présentés sont fictifs. Le logo et certains visuels de la maquette d’origine ont été générés avec ChatGPT.',
+    mediaNote: 'Le logo et certains visuels de la maquette ont été générés avec ChatGPT.',
     resources: [
       {label: 'Ouvrir la maquette Figma', info: 'Maquette mobile · 12 écrans', url: 'https://www.figma.com/design/rfeZphowJmSyywsNI6o93i/NextStep-%C2%B7-Maquette-mobile?m=auto&t=Jg5HgfEmUQtpWBUD-6', kind: 'figma'}
     ]
@@ -142,11 +141,11 @@ export const projects = [
     short: 'Imaginer une application de rencontre au Burundi où chacun peut dire ce qu’il cherche et avancer à son rythme.',
     lead: 'Là où les intentions sont claires.',
     tags: ['UX/UI', 'Personas', 'Contexte d’usage'],
-    status: 'Projet fictif · Étude & maquette mobile',
-    context: 'Nous avons imaginé Penzi en groupe, en licence 2, dans le cours « Création et développement d’outils numériques ». L’idée était de créer une application de rencontre au Burundi qui respecte les envies, la discrétion et le rythme de chacun. Nous avons créé cinq profils fictifs pour nous aider à choisir les fonctions de l’application.',
-    contribution: 'Participation au travail de groupe sur Penzi : définition de l’idée, préparation des profils types, comparaison d’applications existantes et organisation de la navigation. Une réflexion sur la façon de faire connaître le service complète la maquette mobile sur Figma.',
+    status: 'Étude & maquette mobile',
+    context: 'Nous avons imaginé Penzi en groupe, en licence 2, dans le cours « Création et développement d’outils numériques ». L’idée : une application de rencontre au Burundi qui respecte les envies, la discrétion et le rythme de chacun. Cinq personas nous ont guidés dans le choix des fonctions.',
+    contribution: 'Au sein du groupe, j’ai participé à la définition de l’idée, à la création des personas, à la comparaison d’applications existantes et à l’organisation de la navigation. Le projet comprend aussi un plan de lancement et une maquette mobile sur Figma.',
     approach: [
-      'Créer cinq profils types en tenant compte de leurs envies, de leur quotidien, de leur timidité et de leur besoin de discrétion.',
+      'Créer cinq personas en tenant compte de leurs envies, de leur quotidien, de leur timidité et de leur besoin de discrétion.',
       'Comparer des applications de rencontre : à qui elles s’adressent, les langues proposées et ce qui les distingue.',
       'Prévoir des fonctions utiles : préciser ce que l’on cherche, envoyer une invitation, discuter et choisir qui peut voir ses photos.',
       'Organiser les écrans : accueil, profil, attentes, découverte, filtres, conversations et réglages.',
@@ -159,15 +158,15 @@ export const projects = [
       {label: 'Cadre', value: 'Création et développement d’outils numériques'},
       {label: 'Formation', value: 'Licence 2'},
       {label: 'Organisation', value: 'Projet réalisé en groupe'},
-      {label: 'Publics imaginés', value: 'Adultes au Burundi · Cinq profils fictifs'}
+      {label: 'Publics imaginés', value: 'Adultes au Burundi · Cinq personas'}
     ],
-    deliverables: 'Une présentation de l’idée, cinq profils types, une comparaison d’applications et un plan pour faire connaître le service. La maquette mobile sur Figma compte 24 écrans.',
+    deliverables: 'Une présentation de l’idée, cinq personas, une comparaison d’applications et un plan pour faire connaître le service. La maquette mobile sur Figma compte 24 écrans.',
     showcase: {
       label: 'INTENTIONS · RENCONTRES · DISCRÉTION',
       caption: 'La maquette mobile Penzi présentée dans Figma : 24 écrans, de l’accueil aux échanges et aux réglages de visibilité.',
       screens: [
         {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/welcome.webp', alt: 'Accueil de Penzi : Là où les intentions sont claires, avec la signature Maquette : Elfie Zoungrana.'},
-        {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/discover.webp', alt: 'Écran de découverte Penzi, avec le prénom Elfie et un profil de démonstration de Richard.'},
+        {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/discover.webp', alt: 'Écran de découverte Penzi, avec le prénom Elfie et le profil de Richard.'},
         {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/privacy.webp', alt: 'Écran de confidentialité Penzi proposant le choix entre photos masquées et photo visible.'}
       ]
     },
@@ -177,7 +176,7 @@ export const projects = [
     },
     personas: {
       title: 'Partir des besoins des personnes.',
-      intro: 'Nous avons créé cinq profils fictifs : Kaneza, Nadège, Richard, Jean et Dative. En voici trois, avec leurs besoins et les idées proposées par le groupe.',
+      intro: 'Nous avons créé cinq personas : Kaneza, Nadège, Richard, Jean et Dative. En voici trois, avec leurs besoins et les réponses imaginées par le groupe.',
       items: [
         {name: 'Kaneza', role: 'Enseignante · 26 ans', need: 'Faire connaissance en restant discrète et choisir les informations qu’elle partage.', response: 'La possibilité de dire ce qu’elle cherche et de masquer ses photos avant de les partager.'},
         {name: 'Richard', role: 'Comptable · 28 ans', need: 'Oser faire le premier pas et prendre le temps de découvrir une personne par l’écrit.', response: 'Des étapes simples : découvrir un profil, envoyer une invitation, puis discuter.'},
@@ -194,16 +193,16 @@ export const projects = [
       ]
     },
     galleryHeading: 'Des intentions aux premiers échanges.',
-    galleryIntro: 'Quatre des 24 écrans pour préciser ses attentes, découvrir des profils, choisir qui voit ses photos et discuter. Les personnes et les conversations sont inventées pour la maquette.',
+    galleryIntro: 'Quatre des 24 écrans de l’application : préciser ses attentes, découvrir des profils, choisir qui voit ses photos et discuter.',
     gallery: [
       {title: 'Préciser ses intentions', image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/intentions.webp', alt: 'Choix des intentions dans Penzi : écran consacré à la recherche d’une relation sérieuse.'},
-      {title: 'Découvrir des profils', image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/discover.webp', alt: 'Profil de démonstration de Richard dans Penzi, avec ses valeurs et une invitation à prendre le temps de se connaître.'},
+      {title: 'Découvrir des profils', image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/discover.webp', alt: 'Profil de Richard dans Penzi, avec ses valeurs et une invitation à prendre le temps de se connaître.'},
       {title: 'Gérer sa visibilité', image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/privacy.webp', alt: 'Paramètres de confidentialité Penzi : choix de masquer les photos ou de rendre la photo de profil visible.'},
-      {title: 'Commencer à échanger', image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/conversation.webp', alt: 'Exemple fictif d’une conversation dans la messagerie de Penzi.'}
+      {title: 'Commencer à échanger', image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/conversation.webp', alt: 'Conversation dans la messagerie de Penzi.'}
     ],
     promotion: {
       title: 'Faire connaître Penzi, étape par étape.',
-      intro: 'Nous avons imaginé un lancement local, puis une communauté qui grandirait peu à peu. Pour choisir où faire connaître Penzi, nous sommes partis des habitudes de nos profils types.',
+      intro: 'Nous avons imaginé un lancement local, puis une communauté qui grandit peu à peu. Les canaux retenus s’appuient sur les habitudes de nos personas.',
       channels: [
         {title: 'Relais de proximité', audience: 'Communautés locales', text: 'Présenter l’application dans des groupes Facebook et des lieux où les personnes concernées se retrouvent.'},
         {title: 'Contenus & conseils', audience: 'Découverte du concept', text: 'Proposer à des créatrices et créateurs de contenus de parler de l’application à travers des sujets sur les relations et le quotidien.'},
@@ -212,10 +211,8 @@ export const projects = [
       phases: [
         {title: 'Un lancement local', text: 'Commencer à Bujumbura et Gitega, demander des avis et améliorer l’application.'},
         {title: 'Une ouverture progressive', text: 'Laisser le bouche-à-oreille faire grandir la communauté avant de proposer le service dans d’autres villes de la région.'}
-      ],
-      limit: 'Ces idées ont été proposées dans le cadre du cours. Il faudrait les tester avec les personnes concernées pour voir si elles répondent à leurs besoins et si elles donnent envie d’utiliser l’application.'
+      ]
     },
-    mediaNote: 'Penzi est un projet fictif réalisé en cours. Les profils et les conversations sont inventés. La vérification des profils et les réglages de confidentialité sont présentés à titre d’exemple dans la maquette.',
     resources: [
       {label: 'Ouvrir la maquette Figma', info: 'Maquette mobile · 24 écrans', url: 'https://www.figma.com/design/prMxiXCzfgl0GIi1PFBky5/Penzi-%C2%B7-Maquette-mobile?m=auto&t=Jg5HgfEmUQtpWBUD-6', kind: 'figma'}
     ]
@@ -252,12 +249,12 @@ export const projects = [
       "Sensibilisation"
     ],
     "status": "Service civique · Communication & projets zéro déchet",
-    "context": "Un service civique de six mois, du 1er avril au 30 septembre, autour du zéro déchet et du zéro gaspillage. L’association fêtait ses 10 ans cette année-là. Dans un contexte de budgets plus serrés, la communication aidait à faire connaître ses actions, à mobiliser les soutiens et à annoncer les événements locaux.",
-    "contribution": "Création de publications Instagram et LinkedIn, de visuels pour les 10 ans et de plusieurs propositions d’affiches pour la collecte au bassin de la Villette. Canva a servi à organiser les textes, les photos et les informations pratiques. Les missions comprenaient aussi la rédaction d’articles web, la prise de photos, les outils de sensibilisation, la coanimation de stands et d’ateliers, l’aide aux événements, la recherche de partenaires, les cartes et les tableaux de suivi.",
+    "context": "Six mois de service civique chez Zero Waste Paris, une association engagée pour le zéro déchet et le zéro gaspillage, qui fêtait alors ses 10 ans. Avec des budgets plus serrés, la communication devenait essentielle pour faire connaître ses actions, mobiliser ses soutiens et annoncer les événements locaux.",
+    "contribution": "J’ai créé sur Canva des publications Instagram et LinkedIn, les visuels des 10 ans et plusieurs propositions d’affiches pour la collecte au bassin de la Villette. J’ai aussi rédigé des articles pour le site, pris des photos, conçu des outils de sensibilisation, coanimé des stands et des ateliers, aidé à l’organisation des événements, recherché des partenaires et préparé des cartes et des tableaux de suivi.",
     "facts": [
       {
         "label": "Période",
-        "value": "1er avril–30 septembre · 6 mois"
+        "value": "6 mois · D’avril à septembre"
       },
       {
         "label": "Statut",
@@ -281,7 +278,7 @@ export const projects = [
       "Chercher des partenaires, préparer des tableaux de suivi et participer aux bilans des projets.",
       "Aider sur les projets de compostage et suivre les actions menées avec Est Ensemble."
     ],
-    "takeaway": "Le bénévolat donnait déjà un premier aperçu du monde associatif. Ces six mois au sein de l’équipe m’ont permis d’en découvrir le quotidien : préparer les actions, communiquer, suivre plusieurs projets et faire avec des moyens parfois limités. Une expérience qui m’a appris à mieux m’organiser, à m’adapter, à travailler en équipe et à expliquer un sujet selon les personnes à qui le message s’adresse.",
+    "takeaway": "Le bénévolat m’avait donné un premier aperçu du monde associatif. Ces six mois au sein de l’équipe m’en ont fait découvrir le quotidien : préparer les actions, communiquer, suivre plusieurs projets en parallèle et composer avec des moyens parfois limités. J’y ai appris à mieux m’organiser, à m’adapter, à travailler en équipe et à expliquer un même sujet à des publics très différents.",
     "skills": [
       "Communication digitale",
       "Création de contenus",
@@ -331,7 +328,7 @@ export const projects = [
         },
         {
           "title": "Faire connaître la collecte",
-          "text": "Pour la collecte au bassin de la Villette, les affiches mettent en avant une action simple : observer, collecter et comprendre. Le lieu, les créneaux et l’inscription gratuite doivent être faciles à repérer."
+          "text": "Pour la collecte au bassin de la Villette, les affiches mettent en avant une action simple : observer, collecter et comprendre. Le lieu, les créneaux et l’inscription gratuite se repèrent au premier coup d’œil."
         },
         {
           "title": "Essayer plusieurs pistes",
@@ -339,7 +336,7 @@ export const projects = [
         }
       ]
     },
-    "mediaNote": "Créations réalisées avec Canva pour Zero Waste Paris. Les affiches de collecte sont présentées comme des propositions graphiques pour l’événement. Les photos, les chiffres et les résultats des campagnes concernent l’association et son travail collectif.",
+    "mediaNote": "Créations réalisées sur Canva pour Zero Waste Paris. Photos et chiffres : Zero Waste Paris.",
     "resources": [
       {
         "label": "Les propositions pour la collecte",
@@ -385,7 +382,7 @@ export const projects = [
         "galleryLayout": "social",
         "galleryEyebrow": "01 / ANNIVERSAIRE",
         "galleryHeading": "Annoncer les 10 ans de l’association.",
-        "galleryIntro": "Trois visuels pour annoncer l’anniversaire, présenter les actions en quelques chiffres et donner envie de découvrir la suite. Les chiffres concernent les actions de l’association et de ses bénévoles.",
+        "galleryIntro": "Trois visuels pour annoncer l’anniversaire, résumer dix ans d’actions en quelques chiffres et donner envie de suivre la suite.",
         "link": {
           "label": "Voir le carrousel sur Canva",
           "url": "https://www.canva.com/d/UFtfzbu9JdhjCfu"
@@ -403,7 +400,7 @@ export const projects = [
             "image": "/elfie-zoungrana-projets-experiences-numeriques/assets/zero-waste/anniversaire-02.webp",
             "width": 1080,
             "height": 1350,
-            "alt": "Notre impact : plus de 16 000 personnes sensibilisées, 550 événements et animations et 18 500 heures de bénévolat, selon les chiffres présentés dans la création."
+            "alt": "Notre impact : plus de 16 000 personnes sensibilisées, 550 événements et animations et 18 500 heures de bénévolat."
           },
           {
             "title": "Donner envie de suivre la suite",
@@ -420,7 +417,7 @@ export const projects = [
         "galleryLayout": "posters",
         "galleryEyebrow": "02 / ACTION LOCALE",
         "galleryHeading": "Une collecte au bassin de la Villette.",
-        "galleryIntro": "Six propositions d’affiches pour annoncer la collecte citoyenne sur l’eau du 7 juillet, dans un lieu très fréquenté. L’objectif : expliquer l’action et rendre visibles le lieu, les horaires, la gratuité et l’inscription. Photos et illustrations permettent d’explorer plusieurs styles.",
+        "galleryIntro": "Six propositions d’affiches pour annoncer une collecte citoyenne sur l’eau, dans un lieu très fréquenté. Il fallait expliquer l’action et rendre visibles le lieu, les horaires, la gratuité et l’inscription, en explorant plusieurs styles, de la photo à l’illustration.",
         "link": {
           "label": "Voir les six propositions sur Canva",
           "url": "https://canva.link/6de2qhpx52o5q6z"
@@ -476,7 +473,7 @@ export const projects = [
         "galleryLayout": "social",
         "galleryEyebrow": "03 / CAMPAGNE DE DONS",
         "galleryHeading": "Raconter l’histoire et partager le bilan.",
-        "galleryIntro": "Une série de cinq visuels pour présenter la campagne des 10 ans, raconter les grandes étapes de l’association et remercier les soutiens. Les 7 370 € annoncés correspondent au bilan de l’ensemble de la campagne.",
+        "galleryIntro": "Cinq visuels pour lancer la campagne de dons des 10 ans, retracer les grandes étapes de l’association et remercier les donateurs en partageant le bilan : 7 370 € collectés.",
         "link": {
           "label": "Voir la série sur Canva",
           "url": "https://canva.link/qhvhr6bs77obfgz"
@@ -522,14 +519,14 @@ export const projects = [
     ]
   },
   {
-    id: 'becomtech', title: 'BECOMTECH', category: 'communication', year: 'Parcours depuis 2022',
+    id: 'becomtech', title: 'BECOMTECH', category: 'communication', year: '',
     type: 'Ambassadrice · Coordination & mixité dans la tech',
     short: 'Découvrir la tech, organiser des événements et animer une conférence sur l’IA.',
     lead: 'Trouver ma place dans la tech et donner envie à d’autres filles de se lancer.',
     tags: ['Coordination de projet', 'Prise de parole', 'Mixité dans la tech'],
     status: 'Parcours associatif · Ambassadrice',
-    context: 'BECOMTECH aide les filles et les femmes à découvrir le numérique et à y trouver leur place. Mon parcours a commencé en 2022 à Poissy avec JUMP IN TECH, puis s’est poursuivi avec TOGETHER IN TECH, un programme pour les étudiantes du numérique. Ce parcours continue aujourd’hui au sein de la communauté des Ambassadrices.',
-    contribution: 'Comme ambassadrice : interventions dans les établissements scolaires, forums et rencontres avec des professionnelles. Parmi les responsabilités prises, la coordination de l’équipe de préparation de la Fête des Ambassadrices et de la conférence « L’IA dans la vie des femmes : au-delà des clichés », puis l’animation de cette rencontre en ligne.',
+    context: 'BECOMTECH aide les filles et les femmes à découvrir le numérique et à y trouver leur place. Tout a commencé à Poissy avec le programme JUMP IN TECH, puis s’est poursuivi avec TOGETHER IN TECH, destiné aux étudiantes du numérique. Je fais aujourd’hui partie de la communauté des Ambassadrices.',
+    contribution: 'En tant qu’ambassadrice, j’interviens dans des établissements scolaires et des forums, et je participe à des rencontres avec des professionnelles. J’ai coordonné l’équipe de préparation de la Fête des Ambassadrices, puis celle de la conférence en ligne « L’IA dans la vie des femmes : au-delà des clichés », que j’ai animée.',
     approach: [
       'Découvrir le développement web, la communication numérique et les métiers du secteur avec JUMP IN TECH, puis poursuivre avec TOGETHER IN TECH.',
       'Présenter l’association et ses programmes dans des forums, répondre aux questions et adapter mes explications aux personnes présentes.',
@@ -540,8 +537,8 @@ export const projects = [
     takeaway: 'Cet engagement m’a appris à organiser le travail d’une équipe et à prendre la parole avec plus d’assurance. Il m’a aussi donné envie de rendre les sujets tech plus faciles à comprendre et de montrer que les filles y ont toute leur place.',
     skills: ['Coordination de projet', 'Animation de réunions', 'Prise de parole', 'Communication', 'Organisation événementielle', 'Travail en équipe'],
     tools: ['Google Workspace', 'Microsoft Teams', 'Figma'],
-    facts: [{label:'Découverte',value:'JUMP IN TECH · Poissy · Été 2022'},{label:'Suite du parcours',value:'TOGETHER IN TECH, puis communauté des Ambassadrices'},{label:'Engagement étudiant',value:'Engagement étudiant à Paris 8'}],
-    deliverables: 'Des interventions et des présentations, des outils de suivi, des supports de communication, la préparation et l’animation d’une conférence en ligne, ainsi qu’une maquette de fond Teams retravaillée dans Figma.',
+    facts: [{label:'Découverte',value:'JUMP IN TECH · Poissy · Été 2022'},{label:'Suite du parcours',value:'TOGETHER IN TECH, puis communauté des Ambassadrices'},{label:'Engagement étudiant',value:'Université Paris 8'}],
+    deliverables: 'Des interventions et des présentations, des outils de suivi, les listes et les badges de la Fête des Ambassadrices, la préparation et l’animation d’une conférence en ligne, ainsi qu’un fond de visioconférence retravaillé dans Figma.',
     highlights: {
       eyebrow:'DES RESPONSABILITÉS CONCRÈTES',title:'De l’idée à la rencontre.',
       items:[
@@ -550,7 +547,7 @@ export const projects = [
         {title:'Actions de sensibilisation & forums',text:'Échanges avec des élèves et des étudiantes, présentation de JUMP IN TECH et TOGETHER IN TECH, réponses aux questions et rencontres avec des professionnelles de la tech.'}
       ]
     },
-    resources: [{label:'Découvrir les programmes BECOMTECH',info:'Site de l’association',url:'https://becomtech.fr/nos-programmes/',kind:'web'},{label:'Ouvrir la maquette Figma',info:'Fond de visioconférence en quatre panneaux',url:'https://www.figma.com/design/zT7orZvvtVy9uThDTv3FFX?node-id=1-684',kind:'web'},{label:'Voir le fond Teams',info:'Maquette illustrée · 1920 × 1080',url:'/elfie-zoungrana-projets-experiences-numeriques/assets/becomtech/fond-visio-teams-ia-femmes.svg',kind:'web'},{label:'Revoir la conférence sur l’IA',info:'Replay de la rencontre du 11 mars 2026',url:'https://youtu.be/_m1Cfkk4ecA',kind:'web'}]
+    resources: [{label:'Découvrir les programmes BECOMTECH',info:'Site de l’association',url:'https://becomtech.fr/nos-programmes/',kind:'web'},{label:'Revoir la conférence sur l’IA',info:'Replay de la table ronde',url:'https://youtu.be/_m1Cfkk4ecA',kind:'web'}]
   },
   {
     id: 'wonderball', title: 'Wonderball', category: 'design', year: '',
@@ -559,8 +556,8 @@ export const projects = [
     lead: 'Imaginer un site pour découvrir la BD Wonderball.',
     tags: ['Graphisme web', 'Mise en page', 'Navigation'],
     status: 'Maquette web · Format ordinateur',
-    context: 'Maquette réalisée en licence 2, dans le cours « Maîtriser le graphisme web ». L’exercice : imaginer un site autour de la BD Wonderball, choisir son style et organiser les pages pour découvrir la série. Le fichier Figma Slides compte 13 pages au format ordinateur.',
-    contribution: 'Création de la maquette du site : placement des images, organisation des textes et navigation entre les pages. Mon travail porte sur le graphisme et l’interface. Les couvertures, illustrations et extraits viennent de la BD Wonderball.',
+    context: 'Maquette réalisée en licence 2, dans le cours « Maîtriser le graphisme web ». L’exercice : imaginer un site autour de la BD Wonderball, choisir son style et organiser les pages pour faire découvrir la série. La maquette compte 13 pages au format ordinateur.',
+    contribution: 'J’ai conçu la maquette du site : choix graphiques, placement des images, organisation des textes et navigation entre les pages. Les couvertures, les illustrations et les extraits sont ceux de la BD.',
     approach: [
       'Créer l’ambiance dès l’accueil avec un fond sombre, les personnages de la BD, un grand titre et du rouge sur les boutons.',
       'Prévoir les rubriques Albums, Actualités, Auteurs et Contact, avec le même menu sur les pages.',
@@ -573,13 +570,12 @@ export const projects = [
     facts: [
       {label:'Cadre',value:'Licence 2 · Projet universitaire'},
       {label:'Cours',value:'Maîtriser le graphisme web'},
-      {label:'Support',value:'Maquette de site pour ordinateur'},
-      {label:'Fichier',value:'Figma Slides · 13 pages de 1920 × 1080 px'}
+      {label:'Format',value:'Maquette web · 13 pages pour ordinateur'}
     ],
     deliverables: 'Une maquette de 13 pages : accueil, catalogue des cinq albums, fiches des tomes, feuilletage de trois planches, actualités, auteurs et contact.',
     image:'/elfie-zoungrana-projets-experiences-numeriques/assets/wonderball/home.webp',imageWidth:1600,imageHeight:900,
     imageAlt:'Page d’accueil de la maquette web Wonderball : fond sombre, personnages de la BD, titre blanc et bouton rouge, avec la signature Elfie Zoungrana.',
-    caption:'Accueil de la maquette Wonderball · Graphisme web et mise en page : Elfie Zoungrana · Visuels de la série : Éditions Delcourt et les auteurs.',
+    caption:'La page d’accueil de la maquette. Visuels de la série : Éditions Delcourt et les auteurs de Wonderball.',
     primaryAction:{label:'Ouvrir la maquette Figma',info:'Maquette web · Format ordinateur',url:'https://www.figma.com/slides/58HKfRIll2KKoJsQzkbqfR/BD-WonderBall?t=jJrEgFMIHn5DMxwL-6'},
     highlights:{
       eyebrow:'LES CHOIX GRAPHIQUES',
@@ -593,14 +589,14 @@ export const projects = [
     galleryLayout:'desktop',
     galleryEyebrow:'COMPOSITION & NAVIGATION',
     galleryHeading:'Du catalogue aux extraits de la BD.',
-    galleryIntro:'Quatre pages de la maquette : le catalogue, une fiche d’album, un extrait à feuilleter et la présentation des auteurs. Cliquez sur une image pour l’agrandir.',
+    galleryIntro:'Quatre pages de la maquette : le catalogue, une fiche d’album, un extrait à feuilleter et la présentation des auteurs.',
     gallery:[
       {title:'Parcourir les cinq albums',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/wonderball/albums.webp',width:1600,height:900,alt:'Catalogue de la maquette Wonderball : les cinq couvertures présentées sur une photographie nocturne de San Francisco.'},
       {title:'Consulter une fiche d’album',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/wonderball/album-detail.webp',width:1600,height:900,alt:'Fiche du premier tome de Wonderball dans la maquette : couverture, présentation, crédits, miniatures et accès au feuilletage.'},
       {title:'Feuilleter un extrait',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/wonderball/excerpt.webp',width:1600,height:900,alt:'Page de feuilletage de la maquette : planche de la BD au centre, numéro de page et liens de retour et de progression.'},
       {title:'Présenter les auteurs',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/wonderball/authors.webp',width:1600,height:900,alt:'Page Auteurs de la maquette Wonderball, avec une grille distinguant les contributions au scénario, au dessin et aux couleurs.'}
     ],
-    mediaNote:'Projet universitaire de maquette web autour d’une œuvre existante. Couvertures, illustrations et extraits : Wonderball, Éditions Delcourt et les auteurs de la série. Conception de la maquette : Elfie Zoungrana.',
+    mediaNote:'Couvertures, illustrations et extraits : Wonderball, Éditions Delcourt et les auteurs de la série.',
     resources: [
       {label:'Ouvrir la maquette Figma',info:'Maquette web · 13 pages',url:'https://www.figma.com/slides/58HKfRIll2KKoJsQzkbqfR/BD-WonderBall?t=jJrEgFMIHn5DMxwL-6',kind:'figma'}
     ]
@@ -615,8 +611,8 @@ export const projects = [
     "draft": false,
     "short": "Imaginer l’école de demain en équipe et remporter le 1er prix régional du Challenge InnovaTech.",
     "lead": "Une idée pour l’école de demain : apprendre à son rythme, prendre soin de soi et préparer son avenir.",
-    "context": "Nous avons imaginé Happy Learning au Challenge InnovaTech d’Elles Bougent, sur le thème de l’école de demain. Avec l’équipe Génération’Elles, nous avons cherché comment varier les façons d’apprendre, aider chaque élève et préparer son avenir. La finale régionale Île-de-France a eu lieu le 19 mars à l’école 42, à Paris.",
-    "contribution": "Participation aux idées et à la création de Happy Learning avec l’équipe Génération’Elles. Un travail entre étudiantes et lycéennes, avec l’aide d’une marraine qui travaille dans la tech.",
+    "context": "Nous avons imaginé Happy Learning au Challenge InnovaTech d’Elles Bougent, sur le thème de l’école de demain. Avec l’équipe Génération’Elles, nous avons cherché comment varier les façons d’apprendre, aider chaque élève et préparer son avenir. Le projet a été présenté lors de la finale régionale Île-de-France, à l’école 42 à Paris.",
+    "contribution": "J’ai participé à la recherche d’idées et à la création de Happy Learning au sein de l’équipe Génération’Elles, qui réunissait des étudiantes et des lycéennes accompagnées par une marraine travaillant dans la tech.",
     "approach": [
       "Partir des difficultés des élèves : le manque de motivation, la pression scolaire, les inégalités et les questions d’orientation.",
       "Imaginer des cours en présentiel et en ligne, avec plusieurs formats de contenus et une aide adaptée à chaque élève.",
@@ -624,7 +620,7 @@ export const projects = [
       "Préparer une présentation en équipe et une maquette pour montrer notre idée.",
       "Créer aussi une maquette mobile sur Figma : neuf écrans pour l’accueil, les cours, le parcours scolaire, le bien-être, l’avenir, l’agenda et un compagnon pour aider à apprendre."
     ],
-    "takeaway": "Un challenge pour apprendre à partir des besoins des élèves, transformer une idée en maquette et la présenter en équipe. Ce projet réunit mon intérêt pour l’apprentissage et le numérique.",
+    "takeaway": "Ce challenge m’a appris à partir des besoins des élèves, à transformer une idée en maquette et à la présenter en équipe. Il réunit deux sujets qui me tiennent à cœur : l’apprentissage et le numérique.",
     "tags": [
       "École de demain",
       "EdTech",
@@ -640,23 +636,23 @@ export const projects = [
     "tools": [
       "Figma"
     ],
-    "deliverables": "Une présentation en équipe, une maquette numérique et une version mobile de neuf écrans sur Figma. Les documents du challenge et du prix régional sont aussi disponibles.",
+    "deliverables": "Une présentation en équipe, une maquette numérique et une version mobile de neuf écrans sur Figma.",
     "image": "/elfie-zoungrana-projets-experiences-numeriques/assets/happy-learning/concept-maquette.webp",
     "imageAlt": "Page de la présentation collective montrant la maquette Happy Learning sur un ordinateur portable.",
-    "caption": "La maquette du concept telle qu’elle figure dans la présentation collective Happy Learning — Challenge InnovaTech.",
+    "caption": "La maquette du concept, extraite de la présentation réalisée en équipe pour le Challenge InnovaTech.",
     "primaryAction": {
       "label": "Ouvrir la maquette Figma",
       "url": "https://www.figma.com/design/zkIQ8BtgjZv6g1cBUMHPa8/Happy-Learning-%C2%B7-Maquette-mobile?m=auto&t=Jg5HgfEmUQtpWBUD-6"
     },
     "recognition": {
-      "title": "1er prix régional — Île-de-France",
+      "title": "1er prix régional Île-de-France",
       "event": "Challenge InnovaTech · Elles Bougent",
       "team": "Équipe Génération’Elles",
       "description": "Notre équipe Génération’Elles a remporté le 1er prix de la finale régionale Île-de-France du Challenge InnovaTech avec Happy Learning, un projet consacré à l’école de demain.",
       "image": "/elfie-zoungrana-projets-experiences-numeriques/assets/happy-learning/prix-regional.webp",
       "imageAlt": "Trophée Elles Bougent, Challenge InnovaTech : 1er prix Région Île-de-France."
     },
-    "galleryIntro": "Voici quatre des neuf écrans de la version mobile. On y retrouve les grands espaces de Happy Learning. Les informations affichées sont des exemples.",
+    "galleryIntro": "Quatre des neuf écrans de la version mobile, qui reprennent les grands espaces de Happy Learning.",
     "gallery": [
       {
         "title": "Bienvenue",
@@ -706,7 +702,7 @@ export const projects = [
       },
       {
         "label": "Voir l’affiche de l’événement",
-        "info": "PDF · Île-de-France · 19 mars",
+        "info": "PDF · Finale Île-de-France",
         "url": "/elfie-zoungrana-projets-experiences-numeriques/assets/docs/innovatech-affiche-idf-2026.pdf",
         "kind": "pdf"
       }
@@ -719,12 +715,12 @@ export const projects = [
     lead:'Un peu de magie, beaucoup de souvenirs.',
     tags:['UX/UI','Parcours d’achat','Mise en page'],
     context:'Projet de licence 3, réalisé dans le cours « Informatique appliquée au design et à la mise en page ». LicornParty propose d’aider les parents à préparer un anniversaire 100 % licorne : décoration, gâteaux, kits et accessoires au même endroit. Le concept prévoit aussi une livraison à domicile.',
-    contribution:'Création de l’interface et de la mise en page mobile. La maquette Figma montre les étapes pour découvrir les produits, préparer son panier et aller jusqu’à une confirmation de commande fictive.',
+    contribution:'J’ai conçu l’interface et la mise en page mobile. La maquette Figma suit tout le parcours, de la découverte des produits jusqu’à la confirmation de commande.',
     approach:[
       'Ranger les produits dans quatre catégories : kits complets, décoration, gâteaux, costumes et accessoires.',
       'Mettre en avant les informations utiles : contenu du kit, nombre d’enfants, prix, quantité et résumé de la commande.',
       'Garder le même style sur les écrans : couleurs pastel, illustrations, lettres arrondies et boutons faciles à repérer.',
-      'Créer 12 écrans sur Figma : découverte, fiche produit, panier, paiement fictif, confirmation, connexion et inscription.'
+      'Créer 12 écrans sur Figma : découverte, fiche produit, panier, paiement, confirmation, connexion et inscription.'
     ],
     takeaway:'Un exercice pour créer un univers visuel tout en gardant une application simple à parcourir. Les parents doivent pouvoir trouver les produits et comprendre les étapes sans se perdre.',
     skills:['Design d’interface','Hiérarchie visuelle','Mise en page mobile','Organisation des contenus','Parcours d’achat'],
@@ -735,13 +731,13 @@ export const projects = [
       {label:'Public',value:'Parents préparant un anniversaire d’enfant'},
       {label:'Format',value:'Maquette mobile · 12 écrans'}
     ],
-    deliverables:'Une maquette Figma de 12 écrans avec les catégories de produits et les étapes d’une commande fictive.',
+    deliverables:'Une maquette Figma de 12 écrans avec les catégories de produits et toutes les étapes de la commande.',
     showcase:{
       label:'ANNIVERSAIRE · DESIGN · PARCOURS MOBILE',
       screens:[
         {image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/welcome.webp',alt:'Accueil de LicornParty : un peu de magie, beaucoup de souvenirs, avec la signature Elfie Zoungrana.'},
         {image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/categories.webp',alt:'Les quatre univers de LicornParty : kits, décoration, gâteaux, costumes et accessoires.'},
-        {image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/cart.webp',alt:'Panier de démonstration LicornParty avec le kit anniversaire et le choix de quantité.'}
+        {image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/cart.webp',alt:'Panier LicornParty avec le kit anniversaire et le choix de quantité.'}
       ],
       caption:'Des couleurs pastel et des étapes pour choisir les produits et préparer la fête.'
     },
@@ -751,29 +747,28 @@ export const projects = [
       title:'Préparer la fête, étape par étape.',
       items:[
         {title:'Trouver l’inspiration',text:'Retrouver le nécessaire pour un anniversaire dans quatre catégories, avec le même style sur toutes les pages.'},
-        {title:'Composer sa sélection',text:'Voir ce que contient un kit, choisir les quantités et vérifier son panier avant la confirmation fictive.'},
-        {title:'Prolonger la magie',text:'Une autre idée serait de louer un cheval déguisé en licorne pour la fête, avec des centres équestres à choisir en veillant au bien-être de l’animal. Cette partie du projet reste à développer.'}
+        {title:'Composer sa sélection',text:'Voir ce que contient un kit, choisir les quantités et vérifier son panier avant de valider la commande.'},
+        {title:'Prolonger la magie',text:'Le concept propose aussi une animation : la venue d’un cheval déguisé en licorne, avec des centres équestres choisis pour leur attention au bien-être de l’animal.'}
       ]
     },
     galleryHeading:'De la découverte au panier.',
-    galleryIntro:'Quatre des 12 écrans : choisir une catégorie, découvrir un kit, modifier son panier et voir l’étape de paiement fictif.',
+    galleryIntro:'Quatre des 12 écrans : choisir une catégorie, découvrir un kit, modifier son panier et passer au paiement.',
     gallery:[
       {title:'Explorer les univers',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/categories.webp',alt:'Écran des catégories LicornParty, avec les quatre univers de produits et une animation à découvrir prochainement.'},
-      {title:'Découvrir un kit',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/product.webp',alt:'Fiche du kit Anniversaire enchanté : contenu, nombre d’enfants et prix de démonstration.'},
-      {title:'Ajuster son panier',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/cart.webp',alt:'Panier de démonstration : kit, quantité, total et accès à l’étape suivante.'},
-      {title:'Prévisualiser la commande',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/checkout.webp',alt:'Récapitulatif de démonstration au nom d’Elfie Zoungrana : coordonnées fictives et paiement simulé sans débit.'}
+      {title:'Découvrir un kit',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/product.webp',alt:'Fiche du kit Anniversaire enchanté : contenu, nombre d’enfants et prix.'},
+      {title:'Ajuster son panier',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/cart.webp',alt:'Panier : kit, quantité, total et accès à l’étape suivante.'},
+      {title:'Prévisualiser la commande',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/checkout.webp',alt:'Récapitulatif de commande au nom d’Elfie Zoungrana, avec les coordonnées et le paiement.'}
     ],
-    mediaNote:'Projet fictif réalisé en cours. Les produits, prix, coordonnées et commandes sont des exemples pour montrer le fonctionnement imaginé. La livraison et l’animation sont des idées de services à développer.',
     resources:[{label:'Ouvrir la maquette Figma',info:'Maquette mobile · 12 écrans',url:'https://www.figma.com/design/tzB1YgJn1GJCysvzR5ds0G/LicornParty-%C2%B7-Maquette-mobile?m=auto&t=Jg5HgfEmUQtpWBUD-6',kind:'figma'}]
   },
   {
     id:'cauvaillac',title:'Cauvaillac-sur-Garonne',category:'web',year:'',
-    type:'Projet universitaire · Licence 2',status:'Site municipal fictif · Figma & WordPress',
-    short:'Créer le site d’une ville fictive : organiser les informations, préparer les pages et les réaliser sur WordPress.',
+    type:'Projet universitaire · Licence 2',status:'Site municipal · Figma & WordPress',
+    short:'Concevoir le site d’une commune imaginaire, de l’organisation des informations jusqu’à la réalisation sur WordPress.',
     lead:'Une ville imaginée, un site à construire.',
     tags:['WordPress','Arborescence','Conception web'],
-    context:'Projet de licence 2, réalisé dans le cours « Créer un site web dynamique ». Après une découverte des bases de Figma, l’exercice demandait aussi de créer le site sur WordPress. Le sujet : une ville fictive, Cauvaillac-sur-Garonne, avec ses services, ses actualités et les informations du quotidien.',
-    contribution:'Création du site sur WordPress, organisation des rubriques et mise en page des contenus. La maquette Figma reprend les pages du site pour montrer leur présentation et la navigation.',
+    context:'Projet de licence 2 réalisé dans le cours « Créer un site web dynamique ». Après une initiation à Figma, l’exercice consistait à concevoir le site d’une ville imaginée pour l’occasion, Cauvaillac-sur-Garonne, avec ses services, ses actualités et ses informations pratiques, puis à le réaliser sur WordPress.',
+    contribution:'J’ai créé le site sur WordPress, organisé les rubriques et mis en page les contenus. La maquette Figma reprend ces pages pour présenter leur mise en forme et la navigation.',
     approach:[
       'Créer les rubriques : services administratifs et techniques, culture et loisirs, engagements, éducation et histoire de la ville.',
       'Donner un style à la ville avec un logo, des tons bleus, des photos et la devise « Vivre, Grandir, Partager ! ».',
@@ -786,14 +781,14 @@ export const projects = [
     facts:[
       {label:'Cadre',value:'Licence 2 · Projet universitaire'},
       {label:'Cours',value:'Créer un site web dynamique'},
-      {label:'Sujet',value:'Cauvaillac-sur-Garonne · Ville fictive'},
+      {label:'Sujet',value:'Site d’une ville imaginée'},
       {label:'Supports',value:'Site WordPress et maquette Figma'}
     ],
     deliverables:'Un site WordPress et une maquette Figma avec l’accueil, les services de la ville, les informations pratiques et les articles.',
     image:'/elfie-zoungrana-projets-experiences-numeriques/assets/cauvaillac/welcome.webp',imageWidth:1348,imageHeight:936,
     imageAlt:'Bannière d’accueil de la maquette Cauvaillac-sur-Garonne : la devise Vivre, Grandir, Partager sur une photographie de village au bord de l’eau.',
-    caption:'La bannière d’accueil telle qu’elle apparaît dans la maquette Figma du site municipal fictif.',
-    primaryAction:{label:'Voir le site WordPress',info:'Ville fictive · Projet universitaire',url:'https://ville39.wordpress.com/'},
+    caption:'La bannière d’accueil du site, avec la devise de la ville.',
+    primaryAction:{label:'Voir le site WordPress',info:'Site réalisé sur WordPress',url:'https://ville39.wordpress.com/'},
     secondaryAction:{label:'Voir la maquette Figma',url:'https://www.figma.com/design/vB7TcnXJjsGazOSScNGUGd/Cauvaillac-sur-Garonne-%C2%B7-Maquette-mobile?node-id=0-1&t=vivgkqyo9J1e3RpA-1'},
     highlights:{
       eyebrow:'DE LA CONCEPTION À LA RÉALISATION',
@@ -807,16 +802,15 @@ export const projects = [
     galleryLayout:'webpages',
     galleryEyebrow:'LES PAGES DE LA MAQUETTE',
     galleryHeading:'De l’accueil aux services du quotidien.',
-    galleryIntro:'Quatre pages complètes de la maquette Figma pour voir comment le site est organisé. Cliquez sur une image pour l’agrandir.',
+    galleryIntro:'Quatre pages complètes de la maquette Figma, pour voir comment le site est organisé.',
     gallery:[
       {title:'L’accueil et les actualités',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/cauvaillac/home.webp',width:1348,height:4022,alt:'Page d’accueil complète de la maquette Cauvaillac : menu, identité de la ville, bannière, actualités et informations pratiques.'},
       {title:'Les services administratifs',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/cauvaillac/administration.webp',width:1348,height:4660,alt:'Page Services municipaux administratifs de la maquette, avec les accès à la présentation de la mairie, aux démarches et à l’équipe municipale.'},
-      {title:'La culture et les loisirs',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/cauvaillac/culture.webp',width:1348,height:4084,alt:'Page Culture et loisirs de la maquette, présentant les équipements et les activités de la ville fictive.'},
+      {title:'La culture et les loisirs',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/cauvaillac/culture.webp',width:1348,height:4084,alt:'Page Culture et loisirs de la maquette, présentant les équipements et les activités de la ville.'},
       {title:'Les engagements de la ville',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/cauvaillac/engagements.webp',width:1348,height:4850,alt:'Page Engagements de la maquette, organisée autour des thèmes environnementaux, sociaux, éducatifs et citoyens.'}
     ],
-    mediaNote:'La ville et les contenus ont été inventés pour ce projet de cours. Les images présentées viennent de la maquette Figma.',
     resources:[
-      {label:'Voir le site WordPress',info:'Réalisation web · Ville fictive',url:'https://ville39.wordpress.com/',kind:'web'},
+      {label:'Voir le site WordPress',info:'Réalisation web',url:'https://ville39.wordpress.com/',kind:'web'},
       {label:'Voir la maquette Figma',info:'Maquette reprenant les pages du site',url:'https://www.figma.com/design/vB7TcnXJjsGazOSScNGUGd/Cauvaillac-sur-Garonne-%C2%B7-Maquette-mobile?node-id=0-1&t=vivgkqyo9J1e3RpA-1',kind:'figma'}
     ]
   },
@@ -827,7 +821,7 @@ export const projects = [
     lead:'Faire découvrir des créations artisanales sur le web.',
     tags:['Conception web','Identité visuelle','Relation cliente'],
     context:'Pour ce projet tutoré de licence 3, nous avons travaillé avec Moina Accessoires, une petite entreprise d’accessoires personnalisés pour bébés. La créatrice souhaitait mieux présenter ses produits en ligne tout en gardant son univers doux et artisanal. Nous l’avons aidée à préciser ses besoins, à préparer son identité visuelle et les maquettes du site, puis à commencer la création des pages sur WordPress.',
-    contribution:'Projet mené en binôme avec Diandra Agnassia, en échangeant régulièrement avec la créatrice. Ma participation a porté sur l’étude des besoins, la préparation du projet et la rédaction du rapport. Deux entretiens ont été menés de mon côté : l’un sur le web et l’e-commerce, l’autre sur l’UX/UI. Les maquettes et les choix visuels font partie du travail en binôme.',
+    contribution:'Projet mené en binôme avec Diandra Agnassia, en lien régulier avec la créatrice. Je me suis chargée de l’étude des besoins, de la préparation du projet et de la rédaction du rapport, et j’ai mené deux des entretiens professionnels : l’un sur le web et l’e-commerce, l’autre sur l’UX/UI. Les maquettes et les choix visuels ont été réalisés à deux.',
     approach:[
       'Échanger avec la créatrice pour comprendre ses besoins, récupérer les contenus, lui montrer nos avancées et prendre en compte ses retours.',
       'Comparer des marques proches : leur style, leurs contenus, la présentation des produits et la navigation sur leurs sites.',
@@ -844,7 +838,7 @@ export const projects = [
       {label:'Collaboration',value:'Diandra Agnassia · Échanges réguliers avec la créatrice'},
       {label:'Partenaire',value:'Moina Accessoires · Créations artisanales pour bébés'}
     ],
-    deliverables:'Une comparaison de marques, une identité visuelle, le plan du site, des maquettes Figma, un cahier des charges, des entretiens et des idées de supports de communication. Au moment du rendu, nous avions commencé le site sur WordPress, mais il restait à terminer. La vente et le paiement en ligne étaient prévus pour plus tard.',
+    deliverables:'Une comparaison de marques, une identité visuelle, le plan du site, des maquettes Figma, un cahier des charges, des entretiens et des idées de supports de communication. Les premières pages du site ont été créées sur WordPress.',
     image:'/elfie-zoungrana-projets-experiences-numeriques/assets/moina/welcome.webp',imageWidth:1449,imageHeight:800,
     imageAlt:'Bannière de la maquette Moina Accessoires : présentation des attaches-tétines personnalisées et photographie d’une création violette.',
     caption:'Un aperçu de la maquette Figma : un univers doux, des produits mis en valeur et un accès à la personnalisation.',
@@ -854,22 +848,22 @@ export const projects = [
       title:'Créer un site qui correspond à ses besoins.',
       items:[
         {title:'Comprendre l’activité',text:'Nos échanges avec la créatrice nous ont aidées à comprendre ses attentes, ses contraintes et les informations dont les parents ont besoin avant de demander une création personnalisée.'},
-        {title:'Demander des avis professionnels',text:'Les trois entretiens du binôme couvrent le web, l’e-commerce, l’UX/UI et la direction artistique. Les deux entretiens menés de mon côté ont aidé à faire des choix et à proposer des solutions pour le site.'},
+        {title:'Demander des avis professionnels',text:'Trois entretiens avec des professionnels, sur le web, l’e-commerce, l’UX/UI et la direction artistique, ont nourri nos choix et nos propositions pour le site.'},
         {title:'Garder le même style',text:'Le logo, les couleurs et le style se retrouvent sur les maquettes du site, les réseaux sociaux et les supports imprimés.'}
       ]
     },
     galleryLayout:'webpages',
     galleryEyebrow:'LES PAGES DE LA MAQUETTE',
     galleryHeading:'Découvrir, comprendre, personnaliser.',
-    galleryIntro:'Quatre pages de la maquette Figma pour découvrir la marque, ses créations, son histoire et la page de contact. Cliquez sur une image pour l’agrandir.',
+    galleryIntro:'Quatre pages de la maquette Figma pour découvrir la marque, ses créations, son histoire et la page de contact.',
     gallery:[
       {title:'Découvrir la marque',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/moina/home.webp',width:1449,height:3581,alt:'Page d’accueil de la maquette Moina : bannière, sélection de créations, étapes de personnalisation et histoire de la marque.'},
       {title:'Explorer les créations',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/moina/products.webp',width:1449,height:4120,alt:'Catalogue de la maquette Moina Accessoires, présentant les photographies, les noms et les prix des créations personnalisées.'},
       {title:'Comprendre son histoire',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/moina/about.webp',width:1449,height:2776,alt:'Page À propos de la maquette Moina, consacrée à la créatrice, à son histoire et au savoir-faire artisanal.'},
-      {title:'Imaginer une personnalisation',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/moina/create.webp',width:1449,height:1856,alt:'Page Créer de la maquette Moina, avec une présentation du contact et un formulaire de démonstration prérempli au nom d’Elfie Zoungrana.'}
+      {title:'Imaginer une personnalisation',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/moina/create.webp',width:1449,height:1856,alt:'Page Créer de la maquette Moina, avec une présentation du contact et un formulaire prérempli au nom d’Elfie Zoungrana.'}
     ],
-    mediaNote:'Images de la maquette Figma du projet. Le formulaire est un exemple et n’envoie aucun message. Les photos montrent les créations de Moina Accessoires.',
-    resources:[{label:'Ouvrir la maquette Figma',info:'Maquette du site vitrine · Version actuelle',url:'https://www.figma.com/design/zXebZKGCqpcCDRMcUJn12i/Moina-Accesoires--maquette-mobile?m=auto&t=FXqptfitiXI7gjhq-6',kind:'figma'}]
+    mediaNote:'Photos : créations de Moina Accessoires.',
+    resources:[{label:'Ouvrir la maquette Figma',info:'Maquette du site vitrine',url:'https://www.figma.com/design/zXebZKGCqpcCDRMcUJn12i/Moina-Accesoires--maquette-mobile?m=auto&t=FXqptfitiXI7gjhq-6',kind:'figma'}]
   },
   {
     dataWork: {
@@ -890,12 +884,12 @@ export const projects = [
         }
       ]
     },
-    id:'paris8-communication',title:'Université Paris 8',category:'communication',year:'2025',
-    type:'Stage · Rédactrice en communication',status:'Communication institutionnelle · Mai–juillet 2025',
+    id:'paris8-communication',title:'Université Paris 8',category:'communication',year:'',
+    type:'Stage · Rédactrice en communication',status:'Communication institutionnelle',
     short:'Articles, contenus web et affiches pour la fête des personnels, au service communication de Paris 8.',
     lead:'Raconter la vie de l’université, sur le web et sur papier.',
-    context:'Stage au service communication de l’Université Paris 8, du 26 mai au 25 juillet 2025, entre rédaction, mise à jour du site et préparation d’événements. Parmi les supports du service : Intra8, le journal de l’université, et « Tout en 8 », sa lettre d’information hebdomadaire.',
-    contribution:'Rédaction d’articles, de brèves et de portraits, recherches, interviews, relecture et revue de presse. Création de panneaux illustrés pour les stands de la fête des personnels. Avec la webmaster : ajout et mise à jour de contenus sur le site, correction des problèmes d’affichage et aide à l’amélioration de l’accessibilité, en suivant les règles de rédaction du service.',
+    context:'Deux mois de stage au service communication de l’Université Paris 8, entre rédaction, mise à jour du site et préparation d’événements. Le service publie notamment Intra8, le journal de l’université, et « Tout en 8 », sa lettre d’information hebdomadaire.',
+    contribution:'J’ai rédigé des articles, des brèves et des portraits, mené des recherches et des interviews, relu des textes et préparé la revue de presse. Avec la webmaster, j’ai ajouté et mis à jour des contenus sur le site, corrigé des problèmes d’affichage et contribué à améliorer son accessibilité, en suivant les règles de rédaction du service. J’ai aussi créé des panneaux illustrés pour les stands de la fête des personnels.',
     approach:[
       'Chercher et vérifier les informations, préparer les questions et faire les interviews.',
       'Préparer les articles pour Intra8, le site et les autres supports : sujet, titre, introduction et sous-titres, puis relire et corriger avec l’équipe.',
@@ -903,32 +897,31 @@ export const projects = [
       'Suivre chaque semaine les articles de presse avec LuQi / Cision et préparer une revue de presse à faire valider.',
       'Préparer les panneaux de la fête des personnels : noms des activités, illustrations, couleurs et mise en page, puis vérifier les supports avant impression.'
     ],
-    takeaway:'Ce stage m’a appris à adapter les textes au support et à travailler avec une équipe jusqu’à la publication. L’ajout de contenus sur le site a aussi permis de mieux comprendre le lien entre rédaction, affichage et accessibilité.',
+    takeaway:'Ce stage m’a appris à adapter les textes au support et à travailler avec une équipe jusqu’à la publication. En intégrant des contenus sur le site, j’ai aussi mieux compris le lien entre rédaction, affichage et accessibilité.',
     skills:['Rédaction web & éditoriale','Interviews','Intégration web','Accessibilité web','Veille médiatique','Création de supports visuels','Travail collaboratif'],
     tools:['LuQi / Cision','InDesign','Back-office du site institutionnel'],
-    facts:[{label:'Période',value:'26 mai–25 juillet 2025'},{label:'Structure',value:'Université Paris 8 · Service communication'},{label:'Statut',value:'Stage · Rédactrice en communication'}],
+    facts:[{label:'Période',value:'Mai–juillet 2025 · 2 mois'},{label:'Structure',value:'Université Paris 8 · Service communication'},{label:'Statut',value:'Stage · Rédactrice en communication'}],
     deliverables:'Des articles, des brèves et des portraits pour Intra8 et le site, des pages web ajoutées ou mises à jour, une revue de presse et des panneaux pour identifier les stands de la fête des personnels.',
-    image:'/elfie-zoungrana-projets-experiences-numeriques/assets/paris8/intra8-portrait.webp',imageWidth:1800,imageHeight:1273,imageAlt:'Double page 16–17 du journal Intra8 de juillet 2025, avec le portrait de Mélissa Boros rédigé pendant le stage.',
-    caption:'Portrait de Mélissa Boros, Intra8 n° 58, juillet 2025, p. 16–17. Texte rédigé pendant mon stage ; mise en page et publication par le service communication.',
+    image:'/elfie-zoungrana-projets-experiences-numeriques/assets/paris8/intra8-portrait.webp',imageWidth:1800,imageHeight:1273,imageAlt:'Double page du journal Intra8 avec le portrait de Mélissa Boros, rédigé pendant le stage.',
+    caption:'Portrait de Mélissa Boros, rédigé pour Intra8 (n° 58, p. 16-17) et mis en page par le service communication.',
     galleries:[
       {
         id:'articles-intra8',navLabel:'Articles · Intra8',galleryLayout:'editorial',
         galleryEyebrow:'DU TEXTE À LA PUBLICATION',galleryHeading:'Expliquer la préparation au concours de l’ENM.',
-        galleryIntro:'Un autre exemple d’article écrit pendant le stage : la préparation au concours de l’École nationale de la magistrature et les actions pour l’égalité des chances à Paris 8. Cet extrait, comme le portrait de Mélissa Boros présenté plus haut, est tiré du journal Intra8.',
+        galleryIntro:'Autre article écrit pour Intra8 : la préparation au concours de l’École nationale de la magistrature et les actions menées à Paris 8 pour l’égalité des chances.',
         gallery:[{title:'Préparation au concours de l’ENM · Intra8 p. 18–19',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/paris8/intra8-enm.webp',alt:'Double page d’Intra8 consacrée à la préparation au concours de la magistrature et à l’égalité des chances à Paris 8.',width:1800,height:1273}]
       },
       {
         id:'fete-des-personnels',navLabel:'Fête des personnels',galleryLayout:'desktop',
         galleryEyebrow:'AFFICHES & SIGNALÉTIQUE',galleryHeading:'Des stands faciles à repérer.',
-        galleryIntro:'Pour la fête des personnels de Paris 8, création de panneaux colorés pour identifier les jeux, les animations et les espaces d’accueil. Chaque panneau associe un nom lisible et une illustration. Les deux planches ci-dessous réunissent les différentes affiches.',
+        galleryIntro:'Pour la fête des personnels de Paris 8, création de panneaux colorés pour identifier les jeux, les animations et les espaces d’accueil. Chaque panneau associe un nom lisible à une illustration ; l’ensemble est réuni ici sur deux planches.',
         gallery:[
           {title:'Jeux et animations · Planche 1',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/paris8/fete-personnels-jeux.webp',width:2000,height:1414,alt:'Huit panneaux illustrés pour les stands TTMC, mime, Dessinez c’est gagné, tir au but, frisbee, blind test, pétanque et Mölkky.'},
           {title:'Activités et accueil · Planche 2',image:'/elfie-zoungrana-projets-experiences-numeriques/assets/paris8/fete-personnels-accueil.webp',width:2000,height:1414,alt:'Sept panneaux illustrés pour le petit bac, le repos, les fléchettes, le quiz handi, le slalom fauteuil, le cornhole et l’accueil des équipes.'}
         ]
       }
     ],
-    mediaNote:'Articles : rédaction pendant le stage, mise en page et publication du journal par le service communication. Affiches : composition des panneaux pour la fête des personnels.',
-    resources:[{label:'Consulter le journal Intra8',info:'PDF · N°58 · Juillet 2025 · 3,7 Mo',url:'/elfie-zoungrana-projets-experiences-numeriques/assets/docs/paris8-intra8.pdf',kind:'pdf'}]
+    resources:[{label:'Consulter le journal Intra8',info:'PDF · Numéro 58',url:'/elfie-zoungrana-projets-experiences-numeriques/assets/docs/paris8-intra8.pdf',kind:'pdf'}]
   },
   {
     id:'elles-bougent',title:'Elles bougent',category:'communication',year:'',
@@ -937,7 +930,7 @@ export const projects = [
     short:'Participer à des forums et à des challenges pour la place des filles dans les sciences et les technologies.',
     lead:'Rencontrer des femmes de la tech et créer des projets en équipe.',
     context:'Elles bougent fait découvrir les métiers des sciences, de la tech et de l’industrie aux filles. L’association organise des rencontres, des forums et des challenges où élèves et étudiantes échangent avec des professionnelles.',
-    contribution:'Membre de l’association, avec une participation à des forums, au Challenge InnovaTech et au Challenge InnovaTech Collège. Ces rencontres permettent de découvrir des métiers, d’échanger avec des professionnelles et de créer des projets en équipe.',
+    contribution:'Membre de l’association, je participe à des forums, au Challenge InnovaTech et au Challenge InnovaTech Collège. Ces rencontres me permettent de découvrir des métiers, d’échanger avec des professionnelles et de mener des projets en équipe.',
     approach:[
       'Participer à des forums et à des rencontres pour poser des questions sur les métiers scientifiques et techniques.',
       'Créer Happy Learning avec l’équipe Génération’Elles au Challenge InnovaTech, sur le thème de l’école de demain.',
@@ -955,7 +948,7 @@ export const projects = [
     lead:'Jouer avec les images pour donner un style à chaque produit.',
     tags:['Suite Adobe','Affiches','Composition visuelle'],
     context:'Deux projets réalisés en licence 1 avec la suite Adobe. Le premier explore l’univers Nike à travers trois affiches de baskets. Le second reprend les codes de l’Audi RS3 dans des compositions et un montage vidéo. Les marques servent de supports aux exercices de création.',
-    contribution:'Création des affiches et des compositions : placement des produits, choix des fonds, des couleurs et des textes. Le travail joue sur les collages, les contrastes et les effets de papier déchiré. Le projet Audi est présenté avec trois captures et un aperçu vidéo.',
+    contribution:'J’ai créé les affiches et les compositions : placement des produits, choix des fonds, des couleurs et des textes, avec un travail sur les collages, les contrastes et les effets de papier déchiré.',
     approach:[
       'Placer le produit au centre de la composition et organiser les autres éléments autour de lui.',
       'Pour Nike, essayer plusieurs ambiances : fond textile, bandes de papier, couleurs des baskets et contrastes avec le texte.',
@@ -1007,7 +1000,7 @@ export const projects = [
         ]
       }
     ],
-    mediaNote:'Affiches et compositions réalisées pour des exercices de licence 1. Création graphique : Elfie Zoungrana. Marques et images de produits utilisées comme supports de création.',
+    mediaNote:'Exercices universitaires réalisés sans lien avec Nike ni Audi, dont les produits et les logos servent de support de création.',
     resources:[{label:'Ouvrir l’aperçu vidéo Audi',info:'MP4 · 15 s',url:'/elfie-zoungrana-projets-experiences-numeriques/assets/marques/audi-apercu.mp4',kind:'web'}]
   }
 ];

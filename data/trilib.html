@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f3f1ec">
-<meta name="description" content="Datavisualisation interactive des stations Trilib' à Paris à partir de données publiques de la Ville de Paris.">
-<title>Où trier à Paris ? — Datavisualisation | Elfie.Z</title>
+<meta name="description" content="Datavisualisation interactive des stations Trilib’ à Paris à partir de données publiques de la Ville de Paris.">
+<title>Où trier à Paris ? · Datavisualisation | Elfie.Z</title>
 <style>
 :root{--ink:#1c2923;--muted:#5b7066;--bg:#f3f1ec;--paper:#fff;--line:#dce3da;--green:#246447;--mint:#dbebe0;--violet:#6949af;--coral:#c8704b;--night:#132d21}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5}
@@ -46,6 +46,7 @@ nav{flex-wrap:wrap}
   .download,.case-link,.nav-links a { display:inline-flex; align-items:center; min-height:44px; }
   .map-stage svg { min-height:0; }
 }
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 </style>
 </head>
 <body>
@@ -53,14 +54,14 @@ nav{flex-wrap:wrap}
 <header><div class="wrap"><nav aria-label="Navigation principale"><a class="brand" href="../index.html" aria-label="Accueil du portfolio">elfie<span>.z</span></a><div class="nav-links"><a href="../projets.html" aria-current="page">Mes projets <strong>14</strong></a><a href="../parcours.html">Mon parcours</a><a href="../a-propos.html">À propos</a><a class="back" href="../projets.html?categorie=data">← Data &amp; visualisation</a></div></nav></div></header>
 <main class="wrap" id="contenu">
 <div class="hero">
- <div><p class="eyebrow">Mini-projet personnel · Données publiques · Paris</p><h1>Où trier <em>à Paris ?</em></h1><p>Explorer les stations Trilib’ recensées comme étant en service dans les vingt arrondissements. Une carte de points, un classement interactif et un focus sur les 6e et 19e arrondissements.</p></div>
+ <div><p class="eyebrow">Mini-projet personnel · Données publiques · Paris</p><h1>Où trier <em>à Paris ?</em></h1><p>Les stations Trilib’ en service dans les vingt arrondissements de Paris, avec une carte, un classement interactif et un zoom sur les 6e et 19e arrondissements.</p></div>
  <div class="hero-aside"><div class="project-stamp">DATA STORY / CARTOGRAPHIE / HTML · CSS · JS</div><a class="case-link" href="../projets/ou-trier-a-paris.html?v=parcours-projets">Voir la fiche complète du projet <span aria-hidden="true">↗</span></a></div>
 </div>
 <section class="summary" aria-label="Indicateurs clés">
- <div class="stat"><strong id="n-stations">443</strong><span>Stations dans la sélection</span></div>
+ <div class="stat"><strong id="n-stations">443</strong><span>Stations sélectionnées</span></div>
  <div class="stat"><strong id="n-districts">20</strong><span>Arrondissements représentés</span></div>
- <div class="stat" data-highlight="6"><strong>9</strong><span>Stations du 6e dans l’extraction</span></div>
- <div class="stat" data-highlight="19"><strong>46</strong><span>Stations du 19e dans l’extraction</span></div>
+ <div class="stat" data-highlight="6"><strong>9</strong><span>Stations dans le 6e</span></div>
+ <div class="stat" data-highlight="19"><strong>46</strong><span>Stations dans le 19e</span></div>
 </section>
 <div class="controls" aria-label="Filtres des visualisations">
  <div class="chips" role="group" aria-label="Sélection rapide">
@@ -71,32 +72,30 @@ nav{flex-wrap:wrap}
  </div>
  <label class="pick" for="district">Autre arrondissement <select id="district" aria-label="Choisir un arrondissement"><option value="all">Tous les arrondissements</option></select></label>
 </div>
-<p class="status" id="selection-status" role="status">Vue d’ensemble : 443 stations réparties dans 20 arrondissements.</p>
+<p class="status" id="selection-status" role="status">Tout Paris : 443 stations dans 20 arrondissements.</p>
 <div class="dashboard">
- <section class="panel" aria-labelledby="map-title"><div class="panel-head"><div><h2 id="map-title">Carte des stations</h2><p>Points positionnés selon leur latitude et leur longitude</p></div><span class="micro-label">Vue géographique</span></div>
+ <section class="panel" aria-labelledby="map-title"><div class="panel-head"><div><h2 id="map-title">Carte des stations</h2><p>Chaque point correspond à une station</p></div><span class="micro-label">Vue géographique</span></div>
  <div class="map-stage" id="map-stage">
-   <svg id="station-map" viewBox="0 0 950 610" role="img" aria-label="Répartition géographique interactive des stations Trilib' à Paris"></svg>
+   <svg id="station-map" viewBox="0 0 950 610" role="img" aria-label="Répartition géographique interactive des stations Trilib’ à Paris"></svg>
    <div class="marker-tip" id="marker-tip" hidden></div>
  </div>
  <div class="legend"><span><i class="swatch"></i>Autres arrondissements</span><span><i class="swatch six"></i>6e</span><span><i class="swatch nineteen"></i>19e</span></div>
  </section>
- <section class="panel bar-panel" aria-labelledby="bars-title"><div class="panel-head"><div><h2 id="bars-title">Stations par arrondissement</h2><p>Nombre de stations dans l’extraction · Cliquez pour filtrer</p></div><span class="micro-label">20 arr.</span></div><div class="bar-list" id="bar-list"></div><p class="bar-note">Le nombre de stations ne constitue pas un indicateur de fréquentation ni un classement de la qualité du tri.</p></section>
+ <section class="panel bar-panel" aria-labelledby="bars-title"><div class="panel-head"><div><h2 id="bars-title">Stations par arrondissement</h2><p>Nombre de stations par arrondissement</p></div><span class="micro-label">20 arr.</span></div><div class="bar-list" id="bar-list"></div></section>
 </div>
 <div class="bottom">
- <section class="panel" aria-labelledby="addresses-title"><div class="panel-head"><div><h2 id="addresses-title">Explorer les adresses</h2><p id="address-status">443 stations · recherche dans la sélection</p></div></div>
-   <div class="list-actions"><input id="address-search" type="search" placeholder="Rechercher une rue ou une adresse…" aria-label="Rechercher parmi les stations filtrées"><a class="download" href="./trilib-stations.csv" download>Télécharger les données CSV</a></div>
+ <section class="panel" aria-labelledby="addresses-title"><div class="panel-head"><div><h2 id="addresses-title">Explorer les adresses</h2><p id="address-status">443 stations</p></div></div>
+   <div class="list-actions"><input id="address-search" type="search" placeholder="Rue, adresse…" aria-label="Rechercher parmi les stations filtrées"><a class="download" href="./trilib-stations.csv" download>Télécharger les données CSV</a></div>
    <ul class="station-list" id="station-list"></ul>
  </section>
- <section class="panel" aria-labelledby="analysis-title"><div class="panel-head"><div><h2 id="analysis-title">Ce que montrent les données</h2><p>Lecture critique pour comprendre, sans surinterpréter</p></div></div>
+ <section class="panel" aria-labelledby="analysis-title"><div class="panel-head"><div><h2 id="analysis-title">Ce que montrent les données</h2><p>Les principaux enseignements de la carte</p></div></div>
    <div class="analysis"><h3>Une répartition hétérogène</h3>
-   <p>Dans cette extraction, <strong>443 stations</strong> sont indiquées en service à Paris. Le <strong>13e arrondissement (47)</strong> est le plus représenté, devant le <strong>12e et le 19e (46 chacun)</strong>. Le <strong>6e en compte 9</strong>.</p>
-   <h3>Focus 6e et 19e</h3><p>Ces deux arrondissements ont été retenus pour faire le lien avec des territoires étudiés pendant un service civique. Ensemble, ils regroupent <strong>55 stations</strong> dans cette extraction. Le projet utilise exclusivement les données publiques, indépendamment des documents internes de l’association.</p>
-   <h3>Interpréter avec prudence</h3><p>Les écarts bruts ne tiennent compte ni de la population, ni de la superficie, ni des besoins réels, ni de l’ensemble des dispositifs de collecte. Le jeu est un <strong>instantané</strong> : il ne décrit pas nécessairement les installations actuelles.</p>
-   <p class="note">Cartographie sans fond de rues : les points utilisent les coordonnées publiques réelles, projetées sur un repère géographique simplifié. Il ne s’agit pas d’un plan de circulation.</p></div>
+   <p>Paris compte <strong>443 stations</strong> en service dans ce jeu de données. Le <strong>13e arrondissement (47)</strong> est le plus représenté, devant le <strong>12e et le 19e (46 chacun)</strong>. Le <strong>6e en compte 9</strong>.</p>
+   <h3>Zoom sur le 6e et le 19e</h3><p>J’ai choisi ces deux arrondissements, sur lesquels j’avais travaillé pendant mon service civique. Ensemble, ils regroupent <strong>55 stations</strong>, dont 46 dans le 19e et 9 dans le 6e.</p></div>
  </section>
 </div>
 </main>
-<footer><div class="wrap"><p><a href="./femmes-tech.html?v=mobile">Découvrir aussi « Femmes &amp; Tech » →</a></p><p><strong>Source des données :</strong> <a href="https://opendata.paris.fr/explore/dataset/dechets-menagers-points-dapport-volontaire-stations-trilib/" target="_blank" rel="noopener noreferrer">Ville de Paris — Stations Trilib’ (Paris Data)</a>, Licence Ouverte (Etalab). Données préparées dans Google Sheets puis intégrées comme une extraction statique de 443 stations signalées en service. Une ligne par identifiant de station.</p><p><strong>Réalisation :</strong> projet personnel d’Elfie Zoungrana · Visualisations conçues avec HTML, CSS, JavaScript et SVG, sans dépendance à Looker Studio ni à Flourish.</p></div></footer>
+<footer><div class="wrap"><p><a href="./femmes-tech.html?v=mobile">Découvrir aussi « Femmes &amp; Tech » →</a></p><p><strong>Source des données :</strong> <a href="https://opendata.paris.fr/explore/dataset/dechets-menagers-points-dapport-volontaire-stations-trilib/" target="_blank" rel="noopener noreferrer">Ville de Paris, Stations Trilib’ (Paris Data)<span class="sr-only"> (nouvel onglet)</span></a>, Licence Ouverte. Données préparées dans Google Sheets.</p><p><strong>Réalisation :</strong> Elfie Zoungrana, avec HTML, CSS, JavaScript et SVG.</p></div></footer>
 <script type="module">
 import { stations } from "./trilib-data.mjs?v=1";
 const NS="http://www.w3.org/2000/svg";
@@ -128,8 +127,8 @@ function drawMap(rows){const svg=$("station-map");svg.replaceChildren();const ti
  {const west=el("text",{x:100,y:590,class:"tick"}),east=el("text",{x:755,y:590,class:"tick"});west.textContent="← Ouest";east.textContent="Est →";svg.append(west,east);}
 }
 function showBars(){const box=$("bar-list");box.replaceChildren();const ordered=Object.keys(countBy).map(Number).sort(function(a,b){return countBy[b]-countBy[a]||a-b});for(const n of ordered){const row=document.createElement("button");row.type="button";row.className="bar-row";row.setAttribute("aria-pressed",String(String(n)===choice));row.setAttribute("aria-label",label(n)+" arrondissement, "+countBy[n]+" stations, filtrer ce secteur");const nam=document.createElement("span");nam.className="bar-name";nam.textContent=label(n);const track=document.createElement("span");track.className="bar-track";const fill=document.createElement("span");fill.className="bar-fill"+(n===6?" six":n===19?" nineteen":"");fill.style.width=(countBy[n]/47*100).toFixed(2)+"%";track.append(fill);const number=document.createElement("span");number.className="bar-number";number.textContent=countBy[n];row.append(nam,track,number);row.addEventListener("click",function(){setChoice(String(n))});box.append(row)}}
-function showAddresses(rows){const query=$("address-search").value.trim().toLocaleLowerCase("fr");const found=rows.filter(function(s){return s.address.toLocaleLowerCase("fr").includes(query)||String(s.id).includes(query)}).sort(function(a,b){return a.district-b.district||a.address.localeCompare(b.address,"fr")});$("address-status").textContent=found.length+" résultat(s) parmi "+rows.length+" stations sélectionnées";const list=$("station-list");list.replaceChildren();if(!found.length){let li=document.createElement("li");li.className="empty";li.textContent="Aucune adresse trouvée.";list.append(li);return}for(const s of found.slice(0,80)){const li=document.createElement("li"),strong=document.createElement("strong"),small=document.createElement("small");strong.textContent=s.address;small.textContent=label(s.district)+" · #"+s.id;li.append(strong,small);list.append(li)}if(found.length>80){const more=document.createElement("li");more.className="empty";more.textContent="80 premières adresses affichées. Affinez votre recherche.";list.append(more)}}
-function render(){const rows=visible();$("n-stations").textContent=rows.length;$("n-districts").textContent=new Set(rows.map(function(s){return s.district})).size;$("selection-status").replaceChildren();const lead=document.createElement("strong");lead.textContent=selectionName()+" : ";$("selection-status").append(lead,document.createTextNode(rows.length+" stations dans "+new Set(rows.map(function(s){return s.district})).size+" arrondissement(s)."));$("address-search").value="";drawMap(rows);showBars();showAddresses(rows)}
+function showAddresses(rows){const query=$("address-search").value.trim().toLocaleLowerCase("fr");const found=rows.filter(function(s){return s.address.toLocaleLowerCase("fr").includes(query)||String(s.id).includes(query)}).sort(function(a,b){return a.district-b.district||a.address.localeCompare(b.address,"fr")});$("address-status").textContent=found.length+(found.length>1?" résultats":" résultat")+" sur "+rows.length+" stations";const list=$("station-list");list.replaceChildren();if(!found.length){let li=document.createElement("li");li.className="empty";li.textContent="Aucune adresse trouvée.";list.append(li);return}for(const s of found.slice(0,80)){const li=document.createElement("li"),strong=document.createElement("strong"),small=document.createElement("small");strong.textContent=s.address;small.textContent=label(s.district)+" · #"+s.id;li.append(strong,small);list.append(li)}if(found.length>80){const more=document.createElement("li");more.className="empty";more.textContent="80 premières adresses affichées. Affinez votre recherche.";list.append(more)}}
+function render(){const rows=visible();$("n-stations").textContent=rows.length;$("n-districts").textContent=new Set(rows.map(function(s){return s.district})).size;$("selection-status").replaceChildren();const lead=document.createElement("strong");lead.textContent=selectionName()+" : ";$("selection-status").append(lead,document.createTextNode((function(n){return rows.length+" stations"+(n>1?" dans "+n+" arrondissements.":".")})(new Set(rows.map(function(s){return s.district})).size)));$("address-search").value="";drawMap(rows);showBars();showAddresses(rows)}
 $("address-search").addEventListener("input",function(){showAddresses(visible())});
 render();
 </script>
