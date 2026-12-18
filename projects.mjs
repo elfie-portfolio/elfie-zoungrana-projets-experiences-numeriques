@@ -85,7 +85,7 @@ export const projects = [
       label: 'MENTORAT · RÉSEAU · RESSOURCES',
       caption: 'La version mobile de NextStep présentée dans Figma : 12 écrans pour explorer les différents parcours.',
       screens: [
-        {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/nextstep/welcome.webp', alt: 'Accueil de NextStep : Votre avenir prend forme, avec la signature Maquette : Elfie Zoungrana.'},
+        {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/nextstep/welcome.webp', alt: 'Accueil de NextStep : Votre avenir prend forme.'},
         {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/nextstep/dashboard.webp', alt: 'Tableau de bord NextStep : objectif professionnel, progression et suggestion de mentore.'},
         {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/nextstep/mentors.webp', alt: 'Recherche de mentors NextStep : domaines, profils et objectifs d’accompagnement.'}
       ]
@@ -165,7 +165,7 @@ export const projects = [
       label: 'INTENTIONS · RENCONTRES · DISCRÉTION',
       caption: 'La maquette mobile Penzi présentée dans Figma : 24 écrans, de l’accueil aux échanges et aux réglages de visibilité.',
       screens: [
-        {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/welcome.webp', alt: 'Accueil de Penzi : Là où les intentions sont claires, avec la signature Maquette : Elfie Zoungrana.'},
+        {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/welcome.webp', alt: 'Accueil de Penzi : Là où les intentions sont claires.'},
         {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/discover.webp', alt: 'Écran de découverte Penzi, avec le prénom Elfie et le profil de Richard.'},
         {image: '/elfie-zoungrana-projets-experiences-numeriques/assets/penzi/privacy.webp', alt: 'Écran de confidentialité Penzi proposant le choix entre photos masquées et photo visible.'}
       ]
@@ -657,7 +657,7 @@ export const projects = [
       {
         "title": "Bienvenue",
         "image": "/elfie-zoungrana-projets-experiences-numeriques/assets/happy-learning/welcome.webp",
-        "alt": "Écran d’accueil de Happy Learning : apprendre, équilibre et avenir, avec la signature Elfie Zoungrana."
+        "alt": "Écran d’accueil de Happy Learning : apprendre, équilibre et avenir."
       },
       {
         "title": "Apprendre & progresser",
@@ -735,7 +735,7 @@ export const projects = [
     showcase:{
       label:'ANNIVERSAIRE · DESIGN · PARCOURS MOBILE',
       screens:[
-        {image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/welcome.webp',alt:'Accueil de LicornParty : un peu de magie, beaucoup de souvenirs, avec la signature Elfie Zoungrana.'},
+        {image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/welcome.webp',alt:'Accueil de LicornParty : un peu de magie, beaucoup de souvenirs.'},
         {image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/categories.webp',alt:'Les quatre univers de LicornParty : kits, décoration, gâteaux, costumes et accessoires.'},
         {image:'/elfie-zoungrana-projets-experiences-numeriques/assets/licornparty/cart.webp',alt:'Panier LicornParty avec le kit anniversaire et le choix de quantité.'}
       ],
